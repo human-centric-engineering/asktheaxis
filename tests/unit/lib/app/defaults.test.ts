@@ -800,7 +800,9 @@ const SEAM_DEFAULTS: SeamDefault[] = [
   {
     seam: 'lib/app/reserved-tiers.ts',
     risk: 'a stray entry would switch OFF the guard that keeps a reserved tier empty — and it is upstream, where core is the only thing that could put a file there, that the guard is the promise rather than a formality',
-    assert: () => expect(occupiedTiers).toEqual([]),
+    // FORK (Ask the Axis): pinned to the tier we fill, our docs.
+    // Ledger: .context/app/platform-divergences.md row 2.
+    assert: () => expect(occupiedTiers).toEqual(['.context/app']),
   },
   {
     seam: 'lib/app/own-modules.ts',
@@ -838,7 +840,8 @@ const SEAM_DEFAULTS: SeamDefault[] = [
     // that can never fail.
     assert: async () => {
       const seam = await vi.importActual<typeof import('@/lib/app/brand')>('@/lib/app/brand');
-      expect(seam.appBrandName).toBeNull();
+      // FORK (Ask the Axis): pinned to our name. Ledger row 2.
+      expect(seam.appBrandName).toBe('Ask the Axis');
       expect(seam.appBrandLegalName).toBeNull();
       expect(seam.appBrandDescription).toBeNull();
     },

@@ -1,7 +1,7 @@
 {
-  "name": "sunrise",
-  "version": "0.24.0",
-  "description": "A production-ready Next.js starter template designed for rapid application development with AI assistance.",
+  "name": "asktheaxis",
+  "version": "0.1.0",
+  "description": "Ask the Axis, built on the Sunrise starter template.",
   "private": true,
   "engines": {
     "node": ">=24",
@@ -97,25 +97,18 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/human-centric-engineering/sunrise.git"
+    "url": "git+https://github.com/human-centric-engineering/asktheaxis.git"
   },
   "keywords": [
     "nextjs",
-    "typescript",
-    "react",
-    "starter",
-    "template",
-    "boilerplate",
-    "prisma",
-    "tailwind",
-    "better-auth"
+    "sunrise"
   ],
   "author": "Human-Centric Engineering",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/human-centric-engineering/sunrise/issues"
+    "url": "https://github.com/human-centric-engineering/asktheaxis/issues"
   },
-  "homepage": "https://github.com/human-centric-engineering/sunrise#readme",
+  "homepage": "https://github.com/human-centric-engineering/asktheaxis#readme",
   "dependencies": {
     "@anthropic-ai/sdk": "^0.137.0",
     "@aws-sdk/client-s3": "^3.1170.0",

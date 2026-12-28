@@ -18,7 +18,7 @@
  */
 
 /** Product name — page titles, header/footer brand, emails. `null` → "Sunrise". */
-export const appBrandName: string | null = null;
+export const appBrandName: string | null = 'Ask the Axis';
 
 /**
  * Copyright holder, where it differs from the product (e.g. product "ConQuest"
