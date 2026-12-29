@@ -28,8 +28,8 @@ npm run db:seed
 npm run dev
 ```
 
-The app runs on port 3019, set in the committed `.env.development`. Use
-`http://localhost:3019` for both URLs, or `https://asktheaxis.test` if you run
+The app runs on port 3042, set in the committed `.env.development`. Use
+`http://localhost:3042` for both URLs, or `https://asktheaxis.test` if you run
 the HCE dev proxy.
 
 On a fresh database, the first account you create at `/signup` becomes the
